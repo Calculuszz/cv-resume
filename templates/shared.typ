@@ -14,7 +14,8 @@
   #strong[#labels.email:] #link("mailto:" + contact.email)[#contact.email] #separator
   #strong[#labels.phone:] #link("tel:" + contact.phone)[#contact.phone]
   #linebreak()
-  #contact.links.map(l => [#strong[#l.name:] #link(l.url)[#l.label]]).join(separator)
+  // แสดงแค่ชื่อลิงก์ (กดได้) ส่วน URL เต็มเก็บไว้ใน data/common.typ
+  #contact.links.map(l => link(l.url)[#underline[#strong[#l.name]]]).join(separator)
 ]
 
 // หัวข้อหมวด + เส้นคั่น
