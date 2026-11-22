@@ -2,7 +2,7 @@
 #let separator = [ #h(0.2em)|#h(0.2em) ]
 
 // ส่วนหัว: ชื่อ + ข้อมูลติดต่อ
-#let header(person, contact) = align(center)[
+#let header(person, contact, labels: (email: [Email], phone: [Phone])) = align(center)[
   #text(size: 16pt, weight: "bold")[#person.name]
   // ตำแหน่งที่สมัคร (ใส่หรือไม่ใส่ก็ได้) เช่น headline: [Software Engineer]
   #if "headline" in person [
@@ -11,8 +11,8 @@
   ]
   #v(0.3em)
   #person.location #separator
-  #link("mailto:" + contact.email)[#contact.email] #separator
-  #link("tel:" + contact.phone.replace(" ", ""))[#contact.phone]
+  #strong[#labels.email:] #link("mailto:" + contact.email)[#contact.email] #separator
+  #strong[#labels.phone:] #link("tel:" + contact.phone.replace(regex("[^+0-9]"), ""))[#contact.phone]
   #linebreak()
   // แสดงแค่ชื่อลิงก์ (กดได้) ส่วน URL เต็มเก็บไว้ใน data/common.typ
   #contact.links.map(l => link(l.url)[#underline[#strong[#l.name]]]).join(separator)
