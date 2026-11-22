@@ -6,6 +6,7 @@ desktop.ini
 # Company-specific versions (kept local)
 *-agoda.*
 *-bitkub.*
+*-ais.*
 
 # Stray exports from locale files
 locales/*.pdf
