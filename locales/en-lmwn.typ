@@ -23,16 +23,6 @@
         ),
       ),
       (
-        kind: "list",
-        title: [Awards],
-        items: (
-          [*Hug Mae Hackathon:* 1st place nationwide with UpFound (2026). Won a 1,000,000 THB prize and 100,000 THB in seed funding plus a study visit to Huawei in China.],
-          [*AI Preneur:* 1st in the Central Region and Top 10 national finalist of 137 teams with UpFound (2026).],
-          [*TED Fund:* Startup grant for Norwick's health insurance platform (2025).],
-          [*Other finalist placements (2026):* Startup Thailand League (Top 11); IdeaForge Hackathon (Top 4)],
-        ),
-      ),
-      (
         kind: "entries",
         title: [Experience],
         records: (
@@ -42,7 +32,8 @@
             dates: [2025 – Present],
             location: [Bangkok, Thailand],
             bullets: (
-              [Lead technical direction of an Edge AI lost-and-found product: build real-time CCTV item detection in Python with YOLO on Jetson Nano (TensorRT) and lead full-stack development of the web platform for cataloging, search, and claims.],
+              [Lead technical direction and architecture of an Edge AI lost-and-found product that pairs CCTV item detection with a web platform for cataloging, search, and claims.],
+              [Build real-time item detection in Python with YOLO on Jetson Nano (TensorRT) and lead full-stack development of the web platform.],
             ),
           ),
           (
@@ -51,7 +42,7 @@
             dates: [2026 – Present],
             location: [Bangkok, Thailand],
             bullets: (
-              [Build the backend of the Poll feature in the CU NEX app end to end, from architecture, database schema, and APIs to production deployment, ensuring duplicate-free voting under concurrent traffic.],
+              [Build the REST APIs and database schema for the Poll feature in the CU NEX app end to end, from architecture to production deployment, ensuring duplicate-free voting under concurrent traffic.],
             ),
           ),
           (
@@ -64,6 +55,16 @@
               [Implemented W3C Verifiable Credential issuance with Walt.id across frontend and backend.],
             ),
           ),
+        ),
+      ),
+      (
+        kind: "list",
+        title: [Awards],
+        items: (
+          [*Hug Mae Hackathon:* 1st place nationwide with UpFound (2026). Won a 1,000,000 THB prize and 100,000 THB in seed funding plus a study visit to Huawei in China.],
+          [*AI Preneur:* 1st in the Central Region and Top 10 national finalist of 137 teams with UpFound (2026).],
+          [*TED Fund:* Startup grant for Norwick's health insurance platform (2025).],
+          [*Other finalist placements (2026):* Startup Thailand League (Top 11); IdeaForge Hackathon (Top 4)],
         ),
       ),
       (
@@ -85,9 +86,7 @@
             dates: [Sep 2026 – Oct 2026],
             location: [Bangkok, Thailand],
             bullets: (
-              [Led a 15-person team as tech lead and PM, owning planning, task assignment, and code review from kickoff to event day.],
-              [Shipped registration, QR ticketing, and activity booking used by 1,500+ attendees of a three-faculty event, with zero overbooking under booking surges through database-level seat locking.],
-              [Load-tested the system on Supabase by ramping concurrent active users before launch, and wrote API docs and a check-in guide for staff.],
+              [Led a 15-person team to deliver registration, QR ticketing, and activity booking for 1,500+ attendees, keeping seat counts consistent under concurrent bookings with database-level locking (zero overbooking).],
             ),
           ),
         ),
