@@ -23,6 +23,16 @@
         ),
       ),
       (
+        kind: "list",
+        title: [Awards],
+        items: (
+          [*Hug Mae Hackathon:* 1st place nationwide with UpFound (2026). Won a 1,000,000 THB prize and 100,000 THB in seed funding plus a study visit to Huawei in China.],
+          [*AI Preneur:* 1st in the Central Region and Top 10 national finalist of 137 teams with UpFound (2026).],
+          [*TED Fund:* Startup grant for Norwick's health insurance platform (2025).],
+          [*Other finalist placements (2026):* Startup Thailand League (Top 11); IdeaForge Hackathon (Top 4)],
+        ),
+      ),
+      (
         kind: "entries",
         title: [Experience],
         records: (
@@ -55,16 +65,6 @@
               [Implemented W3C Verifiable Credential issuance with Walt.id across frontend and backend.],
             ),
           ),
-        ),
-      ),
-      (
-        kind: "list",
-        title: [Awards],
-        items: (
-          [*Hug Mae Hackathon:* 1st place nationwide with UpFound (2026). Won a 1,000,000 THB prize and 100,000 THB in seed funding plus a study visit to Huawei in China.],
-          [*AI Preneur:* 1st in the Central Region and Top 10 national finalist of 137 teams with UpFound (2026).],
-          [*TED Fund:* Startup grant for Norwick's health insurance platform (2025).],
-          [*Other finalist placements (2026):* Startup Thailand League (Top 11); IdeaForge Hackathon (Top 4)],
         ),
       ),
       (
