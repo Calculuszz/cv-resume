@@ -37,13 +37,23 @@
         title: [Experience],
         records: (
           (
+            title: [Backend Developer],
+            org: [CU NEX Club, with Kasikorn Business-Technology Group],
+            dates: [2026 – Present],
+            location: [Bangkok, Thailand],
+            bullets: (
+              [Engineered the end-to-end Poll feature backend for the CU NEX university app using NestJS, TypeScript, PostgreSQL, and Redis (BullMQ).],
+              [Enforced one ballot per voter under concurrent traffic with PostgreSQL unique constraints and atomic upserts; load-tested to 250 concurrent users at 154 ms p95 with 0% errors.],
+            ),
+          ),
+          (
             title: [Technical Lead & Co-Founder],
             org: [UpFound (Early-stage Startup)],
             dates: [2025 – Present],
             location: [Bangkok, Thailand],
             bullets: (
-              [Lead technical direction and architecture of an Edge AI lost-and-found product that pairs CCTV item detection with a web platform for cataloging, search, and claims.],
-              [Build real-time item detection in Python with YOLO on Jetson Nano (TensorRT) and lead full-stack development of the web platform.],
+              [Built a real-time Edge AI pipeline in Python that detects items left behind on live RTSP CCTV streams using YOLO, ByteTrack, and OpenCV on Jetson Nano (TensorRT).],
+              [Built the FastAPI backend that ingests edge events and matches lost-item reports to detected items with CLIP text and image embeddings, live at up-found.com.],
             ),
           ),
           (
@@ -52,17 +62,8 @@
             dates: [2025],
             location: [Bangkok, Thailand],
             bullets: (
-              [Built the Kotlin (Ktor) backend of a health insurance platform, containerized with Docker, that makes claims faster and more transparent.],
-              [Implemented W3C Verifiable Credential issuance with Walt.id across frontend and backend.],
-            ),
-          ),
-          (
-            title: [Backend Developer],
-            org: [CU NEX Club, with Kasikorn Business-Technology Group],
-            dates: [2026 – Present],
-            location: [Bangkok, Thailand],
-            bullets: (
-              [Build the Poll feature backend in the CU NEX app end to end with NestJS, TypeScript, PostgreSQL, and Redis, ensuring duplicate-free voting under concurrent traffic.],
+              [Developed containerized REST APIs for a health insurance claim platform using Kotlin (Ktor) and Docker.],
+              [Implemented end-to-end W3C Verifiable Credential issuance with Walt.id across frontend and backend to enable tamper-proof digital claim records.],
             ),
           ),
         ),
@@ -72,21 +73,13 @@
         title: [Projects & Leadership],
         records: (
           (
-            title: [Software Engineer, Technology Department],
-            org: [Engineering Student Committee (ESC), Chulalongkorn University],
-            dates: [2026 – Present],
-            location: [Bangkok, Thailand],
-            bullets: (
-              [Build software for faculty activities serving Chulalongkorn engineering students.],
-            ),
-          ),
-          (
-            title: [Tech Lead & Project Manager],
-            org: [SHIVIDNI PHEEDU Halloween Event Website, Chulalongkorn University],
+            title: [Tech Lead & Project Manager, SHIVIDNI PHEEDU Event Platform],
+            org: [Engineering Student Committee (ESC), Chulalongkorn University #h(0.2em)|#h(0.2em) #link("https://github.com/Calculuszz/Shividnipheedu")[GitHub]],
             dates: [Sep 2026 – Oct 2026],
             location: [Bangkok, Thailand],
             bullets: (
-              [Led a 15-person team to deliver registration, QR ticketing, and activity booking for 1,500+ attendees, keeping seat counts consistent under concurrent bookings with database-level locking (zero overbooking).],
+              [Led a 15-person team to build and deploy a web platform (Next.js, TypeScript, Supabase, Vercel) for registration, QR ticketing, and activity booking serving 1,500+ attendees.],
+              [Prevented race conditions during peak booking spikes with row-level locking (SELECT … FOR UPDATE) in PostgreSQL functions on Supabase, achieving zero overbooking.],
             ),
           ),
         ),
@@ -96,9 +89,9 @@
         title: [Skills],
         items: (
           (label: [Languages], value: [TypeScript, JavaScript, Java, Kotlin, Python, SQL, C, C++]),
-          (label: [Backend & Web], value: [Node.js, NestJS, Ktor, REST APIs, React, Next.js, TailwindCSS]),
+          (label: [Backend & Web], value: [Node.js, NestJS, FastAPI, Ktor, REST APIs, React, Next.js, TailwindCSS]),
           (label: [Cloud & Data], value: [AWS, Docker, GitHub Actions, Git, Vercel, PostgreSQL, Redis, MongoDB, Supabase]),
-          (label: [AI & ML], value: [Claude Code, Codex, Cursor, PyTorch, YOLO, OpenCV, TensorRT, Jetson Nano]),
+          (label: [AI & ML], value: [Claude Code, Codex, Cursor, PyTorch, YOLO, CLIP, OpenCV, TensorRT, Jetson Nano]),
         ),
       ),
     ),
