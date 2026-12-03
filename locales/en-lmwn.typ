@@ -52,8 +52,7 @@
             dates: [2026 – Present],
             location: [Bangkok, Thailand],
             bullets: (
-              [Build the backend of the Poll feature in the CU NEX app end to end with NestJS, TypeScript, and PostgreSQL (Kysely), from architecture, schema, and REST APIs to production deployment, ensuring duplicate-free voting under concurrent traffic.],
-              [Offload notifications and share-link creation to background workers with Redis and BullMQ, and implement faculty/year-based eligibility, an admin approval flow with audit logs, and cached results; tested with Vitest and Supertest.],
+              [Build the Poll feature backend in the CU NEX app end to end with NestJS, TypeScript, PostgreSQL, and Redis, ensuring duplicate-free voting under concurrent traffic.],
             ),
           ),
           (
