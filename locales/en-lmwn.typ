@@ -74,7 +74,7 @@
         records: (
           (
             title: [Tech Lead & Project Manager],
-            org: [#link("https://github.com/Calculuszz/Shividnipheedu")[SHIVIDNI PHEEDU Halloween Event Website], Chulalongkorn University],
+            org: [SHIVIDNI PHEEDU Halloween Event Website, Chulalongkorn University #h(0.2em)|#h(0.2em) #link("https://github.com/esc-chula/shividnipheedu-2026")[GitHub]],
             dates: [Sep 2026 – Oct 2026],
             location: [Bangkok, Thailand],
             bullets: (
