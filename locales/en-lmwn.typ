@@ -39,31 +39,31 @@
           (
             title: [Backend Developer],
             org: [CU NEX Club, with Kasikorn Business-Technology Group],
-            dates: [2026 – Present],
+            dates: [Jul 2026 – Present],
             location: [Bangkok, Thailand],
             bullets: (
               [Engineered the end-to-end Poll feature backend for the CU NEX university app using NestJS, TypeScript, PostgreSQL, and Redis (BullMQ).],
-              [Enforced one ballot per voter under concurrent traffic with PostgreSQL unique constraints and atomic upserts; load-tested to 250 concurrent users at 154 ms p95 with 0% errors.],
+              [Enforced one ballot per voter under concurrent traffic with PostgreSQL unique constraints and atomic upserts, and load-tested the API before launch.],
             ),
           ),
           (
             title: [Technical Lead & Co-Founder],
             org: [UpFound (Early-stage Startup)],
-            dates: [2025 – Present],
+            dates: [Dec 2025 – Present],
             location: [Bangkok, Thailand],
             bullets: (
               [Built a real-time Edge AI pipeline in Python that detects items left behind on live RTSP CCTV streams using YOLO, ByteTrack, and OpenCV on Jetson Nano (TensorRT).],
-              [Built the FastAPI backend that ingests edge events and matches lost-item reports to detected items with CLIP text and image embeddings, live at up-found.com.],
+              [Built the FastAPI backend that ingests edge events and matches lost-item reports to detected items with CLIP text and image embeddings.],
             ),
           ),
           (
             title: [Full-Stack Developer & Co-Founder],
             org: [Norwick Co., Ltd. (Startup)],
-            dates: [2025],
+            dates: [Aug 2025 – Feb 2026],
             location: [Bangkok, Thailand],
             bullets: (
               [Developed containerized REST APIs for a health insurance claim platform using Kotlin (Ktor) and Docker.],
-              [Implemented end-to-end W3C Verifiable Credential issuance with Walt.id across frontend and backend to enable tamper-proof digital claim records.],
+              [Implemented end-to-end W3C Verifiable Credential issuance with Walt.id (OpenID4VCI) across frontend and backend to enable tamper-proof digital claim records.],
             ),
           ),
         ),
@@ -73,8 +73,8 @@
         title: [Projects & Leadership],
         records: (
           (
-            title: [Tech Lead & Project Manager, SHIVIDNI PHEEDU Event Platform],
-            org: [Engineering Student Committee (ESC), Chulalongkorn University #h(0.2em)|#h(0.2em) #link("https://github.com/Calculuszz/Shividnipheedu")[GitHub]],
+            title: [Tech Lead & Project Manager],
+            org: [#link("https://github.com/Calculuszz/Shividnipheedu")[SHIVIDNI PHEEDU Halloween Event Website], Chulalongkorn University],
             dates: [Sep 2026 – Oct 2026],
             location: [Bangkok, Thailand],
             bullets: (
