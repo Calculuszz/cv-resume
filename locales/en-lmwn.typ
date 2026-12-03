@@ -47,15 +47,6 @@
             ),
           ),
           (
-            title: [Backend Developer],
-            org: [CU NEX Club, with Kasikorn Business-Technology Group],
-            dates: [2026 – Present],
-            location: [Bangkok, Thailand],
-            bullets: (
-              [Build the Poll feature backend in the CU NEX app end to end with NestJS, TypeScript, PostgreSQL, and Redis, ensuring duplicate-free voting under concurrent traffic.],
-            ),
-          ),
-          (
             title: [Full-Stack Developer & Co-Founder],
             org: [Norwick Co., Ltd. (Startup)],
             dates: [2025],
@@ -63,6 +54,15 @@
             bullets: (
               [Built the Kotlin (Ktor) backend of a health insurance platform, containerized with Docker, that makes claims faster and more transparent.],
               [Implemented W3C Verifiable Credential issuance with Walt.id across frontend and backend.],
+            ),
+          ),
+          (
+            title: [Backend Developer],
+            org: [CU NEX Club, with Kasikorn Business-Technology Group],
+            dates: [2026 – Present],
+            location: [Bangkok, Thailand],
+            bullets: (
+              [Build the Poll feature backend in the CU NEX app end to end with NestJS, TypeScript, PostgreSQL, and Redis, ensuring duplicate-free voting under concurrent traffic.],
             ),
           ),
         ),
